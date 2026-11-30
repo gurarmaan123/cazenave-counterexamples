@@ -1,0 +1,23 @@
+# 10-vertex graph found by exhaustive search (graph6 I?ouPzMLo)
+# n=10 m=21; 0-indexed, one edge per line
+0 4
+0 6
+0 8
+1 4
+1 6
+1 8
+2 5
+2 7
+2 9
+3 5
+3 7
+3 9
+4 6
+4 7
+4 8
+5 7
+5 8
+5 9
+6 8
+6 9
+7 9
