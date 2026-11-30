@@ -16,7 +16,7 @@ Every row was confirmed three ways:
 2. an independent one-graph-at-a-time evaluator;
 3. Cazenave's own `evalnum.py` and `graphs.py`, run unmodified.
 
-The 19 rows reduce to 7 distinct inequalities. Witness graphs are in `witnesses/`, as graph6 plus 0-indexed edge lists.
+The 19 rows are 14 inequivalent inequalities on 6 witness graphs. The equivalent groups are: 720695, 732667, 736731 and 738071 (all λ2 ≤ rank(A)^(R/8)); 2637100 and 2652766 (both λ2 ≤ μ1·log(diam)); 1446525 and 1446865 (the same maximum over both edge orientations). Witness graphs are in `witnesses/`, as graph6 plus 0-indexed edge lists.
 
 | Corpus ID | Statement | Prefix formula (corpus) | Witness | n | m | LHS | RHS | LHS − RHS |
 |---|---|---|---|---|---|---|---|---|

@@ -34,7 +34,7 @@
     - Rook K2xK_m, m = 10-12: 1053551, 2631650, 2634943, 2637100, 2652766.
       - CAVEAT: this rook family is itself known. Trureturing issue #25720 used K7xK2 against a different lambda2 log bound (#118968).
     - 10-vertex graph I?ouPzMLo: 720695, 732667, 736731, 738071 (one inequality, lambda2 <= rank^(R/8)).
-    - These 19 are 7 distinct inequalities.
+    - These 19 IDs are 14 inequivalent inequalities on 6 witness graphs. Equivalent rewordings: the four rank^(R/8) forms; log(diam)*mu1 and log(diam^mu1); the two edge-max cocktail-party forms.
   - **Caveats on the 19:**
     - Absence of evidence only. Google Scholar is unchecked, and one citation list was rate-limited.
     - Many independent groups are mining this corpus right now, and other repos may exist.
